@@ -1,0 +1,1061 @@
+[
+  {
+    "code": "en",
+    "name": "English",
+    "flag": "🇺🇸",
+    "speechLang": "en-US",
+    "words": [
+      {
+        "word": "hello",
+        "translation": "xin chào",
+        "category": "Phrases",
+        "level": "Basic",
+        "id": 1
+      },
+      {
+        "word": "goodbye",
+        "translation": "tạm biệt",
+        "category": "Phrases",
+        "level": "Basic",
+        "id": 2
+      },
+      {
+        "word": "please",
+        "translation": "làm ơn",
+        "category": "Phrases",
+        "level": "Basic",
+        "id": 3
+      },
+      {
+        "word": "thank you",
+        "translation": "cảm ơn",
+        "category": "Phrases",
+        "level": "Basic",
+        "id": 4
+      },
+      {
+        "word": "yes",
+        "translation": "có/vâng",
+        "category": "Phrases",
+        "level": "Basic",
+        "id": 5
+      },
+      {
+        "word": "no",
+        "translation": "không",
+        "category": "Phrases",
+        "level": "Basic",
+        "id": 6
+      },
+      {
+        "word": "water",
+        "translation": "nước",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 7
+      },
+      {
+        "word": "food",
+        "translation": "thức ăn",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 8
+      },
+      {
+        "word": "house",
+        "translation": "nhà",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 9
+      },
+      {
+        "word": "family",
+        "translation": "gia đình",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 10
+      },
+      {
+        "word": "friend",
+        "translation": "bạn bè",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 11
+      },
+      {
+        "word": "book",
+        "translation": "sách",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 12
+      },
+      {
+        "word": "computer",
+        "translation": "máy tính",
+        "category": "Technology",
+        "level": "Basic",
+        "id": 13
+      },
+      {
+        "word": "phone",
+        "translation": "điện thoại",
+        "category": "Technology",
+        "level": "Basic",
+        "id": 14
+      },
+      {
+        "word": "time",
+        "translation": "thời gian",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 15
+      },
+      {
+        "word": "day",
+        "translation": "ngày",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 16
+      },
+      {
+        "word": "year",
+        "translation": "năm",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 17
+      },
+      {
+        "word": "person",
+        "translation": "người",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 18
+      },
+      {
+        "word": "man",
+        "translation": "đàn ông",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 19
+      },
+      {
+        "word": "woman",
+        "translation": "phụ nữ",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 20
+      },
+      {
+        "word": "accomplish",
+        "translation": "hoàn thành",
+        "category": "Verbs",
+        "level": "Intermediate",
+        "id": 21
+      },
+      {
+        "word": "achievement",
+        "translation": "thành tựu",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 22
+      },
+      {
+        "word": "analyze",
+        "translation": "phân tích",
+        "category": "Verbs",
+        "level": "Intermediate",
+        "id": 23
+      },
+      {
+        "word": "approach",
+        "translation": "tiếp cận",
+        "category": "Verbs",
+        "level": "Intermediate",
+        "id": 24
+      },
+      {
+        "word": "benefit",
+        "translation": "lợi ích",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 25
+      },
+      {
+        "word": "challenge",
+        "translation": "thử thách",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 26
+      },
+      {
+        "word": "community",
+        "translation": "cộng đồng",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 27
+      },
+      {
+        "word": "develop",
+        "translation": "phát triển",
+        "category": "Verbs",
+        "level": "Intermediate",
+        "id": 28
+      },
+      {
+        "word": "environment",
+        "translation": "môi trường",
+        "category": "Nature",
+        "level": "Intermediate",
+        "id": 29
+      },
+      {
+        "word": "experience",
+        "translation": "kinh nghiệm",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 30
+      },
+      {
+        "word": "important",
+        "translation": "quan trọng",
+        "category": "Adjectives",
+        "level": "Intermediate",
+        "id": 31
+      },
+      {
+        "word": "increase",
+        "translation": "tăng lên",
+        "category": "Verbs",
+        "level": "Intermediate",
+        "id": 32
+      },
+      {
+        "word": "knowledge",
+        "translation": "kiến thức",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 33
+      },
+      {
+        "word": "opportunity",
+        "translation": "cơ hội",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 34
+      },
+      {
+        "word": "responsible",
+        "translation": "có trách nhiệm",
+        "category": "Adjectives",
+        "level": "Intermediate",
+        "id": 35
+      },
+      {
+        "word": "sophisticated",
+        "translation": "tinh vi",
+        "category": "Adjectives",
+        "level": "Advanced",
+        "id": 36
+      },
+      {
+        "word": "innovation",
+        "translation": "sự đổi mới",
+        "category": "Business",
+        "level": "Advanced",
+        "id": 37
+      },
+      {
+        "word": "comprehensive",
+        "translation": "toàn diện",
+        "category": "Adjectives",
+        "level": "Advanced",
+        "id": 38
+      },
+      {
+        "word": "sustainability",
+        "translation": "tính bền vững",
+        "category": "Nature",
+        "level": "Advanced",
+        "id": 39
+      },
+      {
+        "word": "methodology",
+        "translation": "phương pháp luận",
+        "category": "Nouns",
+        "level": "Advanced",
+        "id": 40
+      },
+      {
+        "word": "unprecedented",
+        "translation": "chưa từng có",
+        "category": "Adjectives",
+        "level": "Advanced",
+        "id": 41
+      },
+      {
+        "word": "implementation",
+        "translation": "triển khai",
+        "category": "Business",
+        "level": "Advanced",
+        "id": 42
+      },
+      {
+        "word": "collaboration",
+        "translation": "hợp tác",
+        "category": "Business",
+        "level": "Advanced",
+        "id": 43
+      },
+      {
+        "word": "infrastructure",
+        "translation": "cơ sở hạ tầng",
+        "category": "Technology",
+        "level": "Advanced",
+        "id": 44
+      },
+      {
+        "word": "paradigm",
+        "translation": "mô hình",
+        "category": "Nouns",
+        "level": "Advanced",
+        "id": 45
+      }
+    ]
+  },
+  {
+    "code": "ko",
+    "name": "한국어",
+    "flag": "🇰🇷",
+    "speechLang": "ko-KR",
+    "words": [
+      {
+        "word": "안녕하세요",
+        "romanization": "annyeonghaseyo",
+        "translation": "xin chào",
+        "category": "Phrases",
+        "level": "Basic",
+        "id": 1
+      },
+      {
+        "word": "감사합니다",
+        "romanization": "gamsahamnida",
+        "translation": "cảm ơn",
+        "category": "Phrases",
+        "level": "Basic",
+        "id": 2
+      },
+      {
+        "word": "네",
+        "romanization": "ne",
+        "translation": "vâng",
+        "category": "Phrases",
+        "level": "Basic",
+        "id": 3
+      },
+      {
+        "word": "아니요",
+        "romanization": "aniyo",
+        "translation": "không",
+        "category": "Phrases",
+        "level": "Basic",
+        "id": 4
+      },
+      {
+        "word": "물",
+        "romanization": "mul",
+        "translation": "nước",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 5
+      },
+      {
+        "word": "음식",
+        "romanization": "eumsik",
+        "translation": "thức ăn",
+        "category": "Food",
+        "level": "Basic",
+        "id": 6
+      },
+      {
+        "word": "집",
+        "romanization": "jip",
+        "translation": "nhà",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 7
+      },
+      {
+        "word": "가족",
+        "romanization": "gajok",
+        "translation": "gia đình",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 8
+      },
+      {
+        "word": "친구",
+        "romanization": "chingu",
+        "translation": "bạn bè",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 9
+      },
+      {
+        "word": "책",
+        "romanization": "chaek",
+        "translation": "sách",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 10
+      },
+      {
+        "word": "컴퓨터",
+        "romanization": "keompyuteo",
+        "translation": "máy tính",
+        "category": "Technology",
+        "level": "Basic",
+        "id": 11
+      },
+      {
+        "word": "전화",
+        "romanization": "jeonhwa",
+        "translation": "điện thoại",
+        "category": "Technology",
+        "level": "Basic",
+        "id": 12
+      },
+      {
+        "word": "시간",
+        "romanization": "sigan",
+        "translation": "thời gian",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 13
+      },
+      {
+        "word": "날",
+        "romanization": "nal",
+        "translation": "ngày",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 14
+      },
+      {
+        "word": "해",
+        "romanization": "hae",
+        "translation": "năm",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 15
+      },
+      {
+        "word": "사람",
+        "romanization": "saram",
+        "translation": "người",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 16
+      },
+      {
+        "word": "남자",
+        "romanization": "namja",
+        "translation": "đàn ông",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 17
+      },
+      {
+        "word": "여자",
+        "romanization": "yeoja",
+        "translation": "phụ nữ",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 18
+      },
+      {
+        "word": "학교",
+        "romanization": "hakgyo",
+        "translation": "trường học",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 19
+      },
+      {
+        "word": "회사",
+        "romanization": "hoesa",
+        "translation": "công ty",
+        "category": "Business",
+        "level": "Basic",
+        "id": 20
+      },
+      {
+        "word": "발전하다",
+        "romanization": "baljeonhada",
+        "translation": "phát triển",
+        "category": "Verbs",
+        "level": "Intermediate",
+        "id": 21
+      },
+      {
+        "word": "성취",
+        "romanization": "seongchwi",
+        "translation": "thành tựu",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 22
+      },
+      {
+        "word": "분석하다",
+        "romanization": "bunseokada",
+        "translation": "phân tích",
+        "category": "Verbs",
+        "level": "Intermediate",
+        "id": 23
+      },
+      {
+        "word": "접근",
+        "romanization": "jeopgeun",
+        "translation": "tiếp cận",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 24
+      },
+      {
+        "word": "이익",
+        "romanization": "iik",
+        "translation": "lợi ích",
+        "category": "Business",
+        "level": "Intermediate",
+        "id": 25
+      },
+      {
+        "word": "도전",
+        "romanization": "dojeon",
+        "translation": "thử thách",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 26
+      },
+      {
+        "word": "공동체",
+        "romanization": "gongdongche",
+        "translation": "cộng đồng",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 27
+      },
+      {
+        "word": "환경",
+        "romanization": "hwangyeong",
+        "translation": "môi trường",
+        "category": "Nature",
+        "level": "Intermediate",
+        "id": 28
+      },
+      {
+        "word": "경험",
+        "romanization": "gyeongheom",
+        "translation": "kinh nghiệm",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 29
+      },
+      {
+        "word": "중요한",
+        "romanization": "jungyohan",
+        "translation": "quan trọng",
+        "category": "Adjectives",
+        "level": "Intermediate",
+        "id": 30
+      },
+      {
+        "word": "증가하다",
+        "romanization": "jeunggahada",
+        "translation": "tăng lên",
+        "category": "Verbs",
+        "level": "Intermediate",
+        "id": 31
+      },
+      {
+        "word": "지식",
+        "romanization": "jisik",
+        "translation": "kiến thức",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 32
+      },
+      {
+        "word": "기회",
+        "romanization": "gihoe",
+        "translation": "cơ hội",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 33
+      },
+      {
+        "word": "책임감",
+        "romanization": "chaegimgam",
+        "translation": "trách nhiệm",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 34
+      },
+      {
+        "word": "문화",
+        "romanization": "munhwa",
+        "translation": "văn hóa",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 35
+      },
+      {
+        "word": "정교한",
+        "romanization": "jeonggyohan",
+        "translation": "tinh vi",
+        "category": "Adjectives",
+        "level": "Advanced",
+        "id": 36
+      },
+      {
+        "word": "혁신",
+        "romanization": "hyeoksin",
+        "translation": "đổi mới",
+        "category": "Business",
+        "level": "Advanced",
+        "id": 37
+      },
+      {
+        "word": "포괄적인",
+        "romanization": "pogwaljeogin",
+        "translation": "toàn diện",
+        "category": "Adjectives",
+        "level": "Advanced",
+        "id": 38
+      },
+      {
+        "word": "지속가능성",
+        "romanization": "jisokganeungseong",
+        "translation": "bền vững",
+        "category": "Nature",
+        "level": "Advanced",
+        "id": 39
+      },
+      {
+        "word": "방법론",
+        "romanization": "bangbeomron",
+        "translation": "phương pháp luận",
+        "category": "Nouns",
+        "level": "Advanced",
+        "id": 40
+      },
+      {
+        "word": "전례없는",
+        "romanization": "jeollyeeomneun",
+        "translation": "chưa từng có",
+        "category": "Adjectives",
+        "level": "Advanced",
+        "id": 41
+      },
+      {
+        "word": "실행",
+        "romanization": "silhaeng",
+        "translation": "triển khai",
+        "category": "Business",
+        "level": "Advanced",
+        "id": 42
+      },
+      {
+        "word": "협력",
+        "romanization": "hyeomnyeok",
+        "translation": "hợp tác",
+        "category": "Business",
+        "level": "Advanced",
+        "id": 43
+      },
+      {
+        "word": "인프라",
+        "romanization": "inpeura",
+        "translation": "cơ sở hạ tầng",
+        "category": "Technology",
+        "level": "Advanced",
+        "id": 44
+      },
+      {
+        "word": "패러다임",
+        "romanization": "paereodaim",
+        "translation": "mô hình",
+        "category": "Nouns",
+        "level": "Advanced",
+        "id": 45
+      }
+    ]
+  },
+  {
+    "code": "zh",
+    "name": "中文",
+    "flag": "🇨🇳",
+    "speechLang": "zh-CN",
+    "words": [
+      {
+        "word": "你好",
+        "romanization": "nǐ hǎo",
+        "translation": "xin chào",
+        "category": "Phrases",
+        "level": "Basic",
+        "id": 1
+      },
+      {
+        "word": "谢谢",
+        "romanization": "xiè xiè",
+        "translation": "cảm ơn",
+        "category": "Phrases",
+        "level": "Basic",
+        "id": 2
+      },
+      {
+        "word": "是",
+        "romanization": "shì",
+        "translation": "vâng",
+        "category": "Phrases",
+        "level": "Basic",
+        "id": 3
+      },
+      {
+        "word": "不",
+        "romanization": "bù",
+        "translation": "không",
+        "category": "Phrases",
+        "level": "Basic",
+        "id": 4
+      },
+      {
+        "word": "水",
+        "romanization": "shuǐ",
+        "translation": "nước",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 5
+      },
+      {
+        "word": "食物",
+        "romanization": "shí wù",
+        "translation": "thức ăn",
+        "category": "Food",
+        "level": "Basic",
+        "id": 6
+      },
+      {
+        "word": "家",
+        "romanization": "jiā",
+        "translation": "nhà",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 7
+      },
+      {
+        "word": "家庭",
+        "romanization": "jiā tíng",
+        "translation": "gia đình",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 8
+      },
+      {
+        "word": "朋友",
+        "romanization": "péng yǒu",
+        "translation": "bạn bè",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 9
+      },
+      {
+        "word": "书",
+        "romanization": "shū",
+        "translation": "sách",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 10
+      },
+      {
+        "word": "电脑",
+        "romanization": "diàn nǎo",
+        "translation": "máy tính",
+        "category": "Technology",
+        "level": "Basic",
+        "id": 11
+      },
+      {
+        "word": "电话",
+        "romanization": "diàn huà",
+        "translation": "điện thoại",
+        "category": "Technology",
+        "level": "Basic",
+        "id": 12
+      },
+      {
+        "word": "时间",
+        "romanization": "shí jiān",
+        "translation": "thời gian",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 13
+      },
+      {
+        "word": "天",
+        "romanization": "tiān",
+        "translation": "ngày",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 14
+      },
+      {
+        "word": "年",
+        "romanization": "nián",
+        "translation": "năm",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 15
+      },
+      {
+        "word": "人",
+        "romanization": "rén",
+        "translation": "người",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 16
+      },
+      {
+        "word": "男人",
+        "romanization": "nán rén",
+        "translation": "đàn ông",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 17
+      },
+      {
+        "word": "女人",
+        "romanization": "nǚ rén",
+        "translation": "phụ nữ",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 18
+      },
+      {
+        "word": "学校",
+        "romanization": "xué xiào",
+        "translation": "trường học",
+        "category": "Nouns",
+        "level": "Basic",
+        "id": 19
+      },
+      {
+        "word": "公司",
+        "romanization": "gōng sī",
+        "translation": "công ty",
+        "category": "Business",
+        "level": "Basic",
+        "id": 20
+      },
+      {
+        "word": "发展",
+        "romanization": "fā zhǎn",
+        "translation": "phát triển",
+        "category": "Verbs",
+        "level": "Intermediate",
+        "id": 21
+      },
+      {
+        "word": "成就",
+        "romanization": "chéng jiù",
+        "translation": "thành tựu",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 22
+      },
+      {
+        "word": "分析",
+        "romanization": "fēn xī",
+        "translation": "phân tích",
+        "category": "Verbs",
+        "level": "Intermediate",
+        "id": 23
+      },
+      {
+        "word": "方法",
+        "romanization": "fāng fǎ",
+        "translation": "tiếp cận",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 24
+      },
+      {
+        "word": "利益",
+        "romanization": "lì yì",
+        "translation": "lợi ích",
+        "category": "Business",
+        "level": "Intermediate",
+        "id": 25
+      },
+      {
+        "word": "挑战",
+        "romanization": "tiǎo zhàn",
+        "translation": "thử thách",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 26
+      },
+      {
+        "word": "社区",
+        "romanization": "shè qū",
+        "translation": "cộng đồng",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 27
+      },
+      {
+        "word": "环境",
+        "romanization": "huán jìng",
+        "translation": "môi trường",
+        "category": "Nature",
+        "level": "Intermediate",
+        "id": 28
+      },
+      {
+        "word": "经验",
+        "romanization": "jīng yàn",
+        "translation": "kinh nghiệm",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 29
+      },
+      {
+        "word": "重要",
+        "romanization": "zhòng yào",
+        "translation": "quan trọng",
+        "category": "Adjectives",
+        "level": "Intermediate",
+        "id": 30
+      },
+      {
+        "word": "增加",
+        "romanization": "zēng jiā",
+        "translation": "tăng lên",
+        "category": "Verbs",
+        "level": "Intermediate",
+        "id": 31
+      },
+      {
+        "word": "知识",
+        "romanization": "zhī shí",
+        "translation": "kiến thức",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 32
+      },
+      {
+        "word": "机会",
+        "romanization": "jī huì",
+        "translation": "cơ hội",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 33
+      },
+      {
+        "word": "责任",
+        "romanization": "zé rèn",
+        "translation": "trách nhiệm",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 34
+      },
+      {
+        "word": "文化",
+        "romanization": "wén huà",
+        "translation": "văn hóa",
+        "category": "Nouns",
+        "level": "Intermediate",
+        "id": 35
+      },
+      {
+        "word": "精致",
+        "romanization": "jīng zhì",
+        "translation": "tinh vi",
+        "category": "Adjectives",
+        "level": "Advanced",
+        "id": 36
+      },
+      {
+        "word": "创新",
+        "romanization": "chuàng xīn",
+        "translation": "đổi mới",
+        "category": "Business",
+        "level": "Advanced",
+        "id": 37
+      },
+      {
+        "word": "全面",
+        "romanization": "quán miàn",
+        "translation": "toàn diện",
+        "category": "Adjectives",
+        "level": "Advanced",
+        "id": 38
+      },
+      {
+        "word": "可持续性",
+        "romanization": "kě chí xù xìng",
+        "translation": "bền vững",
+        "category": "Nature",
+        "level": "Advanced",
+        "id": 39
+      },
+      {
+        "word": "方法论",
+        "romanization": "fāng fǎ lùn",
+        "translation": "phương pháp luận",
+        "category": "Nouns",
+        "level": "Advanced",
+        "id": 40
+      },
+      {
+        "word": "前所未有",
+        "romanization": "qián suǒ wèi yǒu",
+        "translation": "chưa từng có",
+        "category": "Adjectives",
+        "level": "Advanced",
+        "id": 41
+      },
+      {
+        "word": "实施",
+        "romanization": "shí shī",
+        "translation": "triển khai",
+        "category": "Business",
+        "level": "Advanced",
+        "id": 42
+      },
+      {
+        "word": "合作",
+        "romanization": "hé zuò",
+        "translation": "hợp tác",
+        "category": "Business",
+        "level": "Advanced",
+        "id": 43
+      },
+      {
+        "word": "基础设施",
+        "romanization": "jī chǔ shè shī",
+        "translation": "cơ sở hạ tầng",
+        "category": "Technology",
+        "level": "Advanced",
+        "id": 44
+      },
+      {
+        "word": "范式",
+        "romanization": "fàn shì",
+        "translation": "mô hình",
+        "category": "Nouns",
+        "level": "Advanced",
+        "id": 45
+      }
+    ]
+  }
+]
